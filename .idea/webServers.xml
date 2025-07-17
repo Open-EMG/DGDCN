@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="b39ee273-1a74-41ef-ab36-5d905c50a97f" name="eeg-gnn-ssl">
+        <fileTransfer rootFolder="/home/guoyao" accessType="SFTP" host="10.46.16.251" port="22" sshConfigId="5807c780-5662-4fb6-ba99-5f8474180ba7" sshConfig="guoyao@10.46.16.251:22 password" />
+      </webServer>
+    </option>
+  </component>
+</project>
